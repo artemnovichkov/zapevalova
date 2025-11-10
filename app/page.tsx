@@ -1,4 +1,4 @@
-import Image from "next/image";
+const basePath = process.env.NODE_ENV === 'production' ? '/zapevalova' : '';
 
 export default function Home() {
   return (
@@ -7,8 +7,9 @@ export default function Home() {
         {/* Hero Section */}
         <section className="text-center mb-24">
           <div className="mb-8">
-            <Image
-              src="/avatar.png"
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`${basePath}/avatar.png`}
               alt="Lyudmila Zapevalova"
               width={160}
               height={160}
